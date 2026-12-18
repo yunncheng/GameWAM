@@ -1,5 +1,7 @@
 <h1 align="center">GameWAM:<br>A World Action Model for Video Games</h1>
 
+<h2 align="center">🎉 Accepted at ICLR 2027 🎉</h2>
+
 <p align="center">
   <strong>Yuncheng Guo<sup>1</sup>, Zhanqiu Zhang<sup>2,†</sup>, Yiwen Guo<sup>3,†</sup>, Weijia Li<sup>4,†</sup></strong>
   <br>
