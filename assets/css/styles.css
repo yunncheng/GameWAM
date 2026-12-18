@@ -76,8 +76,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .hero-glow::after { content: ""; position: absolute; inset: 70px; border: 1px solid rgba(128,100,232,.13); border-radius: 50%; }
 .hero-content { position: relative; text-align: center; }
 .eyebrow, .section-index, .mini-label { text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 800; }
-.eyebrow { display: inline-flex; align-items: center; gap: 11px; color: #9da9bd; }
-.eyebrow span { width: 26px; height: 1px; background: var(--cyan); }
+.eyebrow { color: #9da9bd; font-size: clamp(16px, 2.2vw, 22px); }
 .hero h1 { margin: 17px 0 0; font-size: clamp(78px, 12vw, 164px); line-height: .88; letter-spacing: -.075em; font-weight: 820; }
 .hero h1 span { color: transparent; -webkit-text-stroke: 2px var(--cyan); text-shadow: 0 0 38px rgba(83,217,202,.12); }
 .hero-title { margin: 26px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(25px, 3vw, 40px); letter-spacing: -.035em; }
